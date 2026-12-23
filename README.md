@@ -327,3 +327,7 @@ Thank you to our current backers ([Gui Santos](https://github.com/guiofsaints) a
 MIT — applies to the converter (code + skill definition) in this repository, **not** to any book or document you process with it.
 
 
+# Abdul's playbook workspace
+
+This fork's `abdul/source-to-playbook` branch includes a [strategy extraction skill](skills/strategy-playbook/SKILL.md), a [catalog of generated skills](generated-skills/README.md), and [workflow and retrieval instructions](docs/abdul-playbooks.md). The catalog contains synthesized skill text. Source documents remain in the local vault/assets lanes.
+

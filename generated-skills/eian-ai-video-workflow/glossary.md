@@ -1,0 +1,15 @@
+# Glossary
+- **Aspect ratio**: Output width relative to height (Ch 02).
+- **Continuity**: Consistent identities, props, space, and action across frames or cuts (Ch 02–04).
+- **Endpoint frames**: A shot's specified first and last images (Ch 02).
+- **Generation handles**: Extra footage around intended edit points (Ch 02–03).
+- **Independent review**: A fresh assessment of artifacts without the maker's favorable interpretation (Ch 01, 03–04).
+- **Palette**: Approved scene colors and relationships (Ch 02).
+- **Preference proxy**: A decision role restricted to explicitly delegated authority (Ch 01).
+- **Reroll**: Another generation attempt; the source's 抽卡 metaphor refers to chance-driven attempts (Ch 03).
+- **Screen direction**: Movement described relative to the viewer's left/right (Ch 02–03).
+- **Self-contained shot**: A shot requiring little continuous action matching with adjacent shots (Ch 01).
+- **Seven-part prompt**: Style, camera, composition/color, characters, timeline, sound, constraints (Ch 03).
+- **Shot table**: Per-shot production specification covering timing, framing, action, and transitions (Ch 02).
+- **Style reference**: An approved visual example anchoring the film's appearance (Ch 02).
+- **Value contrast**: Light/dark separation that makes subjects readable (Ch 02).

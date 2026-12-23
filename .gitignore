@@ -28,3 +28,5 @@ docs/BACKERS.md
 
 # Local evaluation work products
 .eval-work/
+# Local export lock, coordinated by flock on macOS/Linux.
+/generated-skills/.sync.lock
